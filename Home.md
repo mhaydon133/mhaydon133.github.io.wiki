@@ -1,8 +1,4 @@
-<!DOCTYPE html>
 <html>
-<head>
-<title>HTML Tags </title>
-</head>
 <body>
 <table width="100%" border="1">
   <tr>
